@@ -1,0 +1,17 @@
+Agentic RAG and AI Agents Overview
+==================================
+
+Retrieval-Augmented Generation (RAG) is a technique that optimizes the output of a Large Language Model (LLM) by referencing an authoritative, external knowledge base before generating a response. RAG reduces hallucinations by grounding the model's outputs in real-world facts rather than relying solely on its internal training weights.
+
+The Standard RAG Pipeline consists of:
+1. Document Parsing: Extracting text from files (like PDF, TXT, or MD).
+2. Chunking: Splitting text into smaller, overlapping segments to maintain context boundaries.
+3. Embeddings: Converting text chunks into high-dimensional vector representations using an embedding model (like all-MiniLM-L6-v2).
+4. Vector Database: Storing and indexing the embeddings in a database (like ChromaDB).
+5. Retrieval: Performing a semantic search using cosine similarity to fetch the top-k most relevant chunks matching the user's query.
+6. Grounding: Constructing a prompt that embeds the retrieved context alongside the user's question, instructing the LLM to generate an answer based only on the provided context.
+
+AI Agents and the Model Context Protocol (MCP):
+An AI Agent is an autonomous system capable of utilizing tools to achieve a specific goal. Rather than relying on simple linear retrieval, an Agent can decide when to use a search tool, execute code, read a file, or query a database.
+
+The Model Context Protocol (MCP) is an open standard designed to enable secure, structured integration between LLMs and local tools or data sources. Under MCP, a Host Application connects to one or more MCP Servers, which expose executable tools (like calculators, note readers, or SQL queries) and resources. The agent uses capability discovery to dynamically invoke the correct tool during a conversation.

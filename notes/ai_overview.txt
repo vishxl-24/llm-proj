@@ -1,0 +1,9 @@
+Artificial Intelligence (AI) Overview
+====================================
+Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think like humans and mimic their actions. The term may also be applied to any machine that exhibits traits associated with a human mind such as learning and problem-solving.
+
+Machine Learning (ML) is a subset of AI that allows software applications to become more accurate in predicting outcomes without being explicitly programmed to do so. Machine learning algorithms use historical data as input to predict new output values.
+
+Deep Learning (DL) is a further subset of ML based on artificial neural networks with representation learning. The adjective "deep" in deep learning refers to the use of multiple layers in the network.
+
+Natural Language Processing (NLP) is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human languages, in particular how to program computers to process and analyze large amounts of natural language data.
